@@ -1,0 +1,13 @@
+:root { --max: 800px; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; line-height: 1.5; }
+.container { max-width: var(--max); margin: 0 auto; padding: 1rem; }
+header { background: #f7f7f7; border-bottom: 1px solid #eaeaea; }
+nav a { margin-right: 1rem; text-decoration: none; color: #222; }
+h1, h2 { line-height: 1.2; }
+form { display: grid; gap: 0.5rem; max-width: 420px; }
+input, button { padding: 0.6rem 0.8rem; font: inherit; }
+button { cursor: pointer; }
+@media (max-width: 600px) {
+  nav a { display: inline-block; margin: 0 0.5rem 0.5rem 0; }
+}
